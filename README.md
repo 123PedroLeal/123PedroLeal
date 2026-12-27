@@ -5,6 +5,8 @@ Buenos Aires, Argentina · English / [Español](./README-ES.md)
 
 I help operations teams answer three questions. Where are we losing time or money? Which change is worth making? How will we know if it worked?
 
+[Try the interactive demos (in Spanish)](https://portfolio-123pedroleal.netlify.app/) · [English CV (PDF)](https://portfolio-123pedroleal.netlify.app/Pedro-Leal-CV-EN.pdf)
+
 ## What I work on
 
 - **Process improvement** — I work with operations teams to choose metrics, estimate potential savings and build business cases.
