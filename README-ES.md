@@ -5,6 +5,8 @@ Buenos Aires, Argentina · [English](./README.md) / Español
 
 Ayudo a equipos de operaciones a responder tres preguntas. ¿Dónde perdemos tiempo o dinero? ¿Qué cambio vale la pena implementar? ¿Cómo sabremos si funcionó?
 
+[Probar las demos del portafolio](https://portfolio-123pedroleal.netlify.app/) · [CV en español (PDF)](https://portfolio-123pedroleal.netlify.app/Pedro-Leal-CV-ES.pdf)
+
 ## En qué trabajo
 
 - **Mejora de procesos** — Junto con los equipos de operaciones, defino indicadores, estimo ahorros potenciales y preparo casos de negocio.
